@@ -1,0 +1,5 @@
+[
+  { "name": "Todo App", "tech": ["React", "LocalStorage"], "url": "#" },
+  { "name": "Weather App", "tech": ["JS", "OpenWeather API"], "url": "#" },
+  { "name": "Portfolio", "tech": ["HTML", "CSS"], "url": "#" }
+]
